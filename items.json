@@ -1,0 +1,31 @@
+{
+    "PC": {
+        "type":"",
+        "name":"",
+        "cpu":"",
+        "ram":"",
+        "disk":"",
+        "gpu":"",
+        "user":"",
+        "accessories":""
+    },
+
+    "iPhone": {
+        "name":"",
+        "imei":"",
+        "number":"",
+        "user":"",
+        "model":"",
+        "size":""
+    },
+
+    "iPad": {
+        "name":"",
+        "imei":"",
+        "number":"",
+        "user":"",
+        "model":"",
+        "size":""
+    }
+
+}
